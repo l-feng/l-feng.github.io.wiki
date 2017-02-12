@@ -1,0 +1,6 @@
+控件的架构：
+在android中，控件被分为两类，ViewGroup 和View控件
+viewGroup作为父控件包含多个控件，并管理包含的view控件
+android中，windows对象通常是由PhoneWindow来实现的，我们通常将第一个decorView作为整个窗口的根View，它包含着我们常用的方法。
+我们所有的监听事件是由WMS来进行接收的。并通过activity对象回调相应的OnclickListener。在显示上面，view通常是由title和contentview
+来实现的。
