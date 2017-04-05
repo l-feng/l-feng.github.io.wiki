@@ -1,1 +1,1 @@
-Welcome to the l-feng.github.io wiki!
+本GitHub上面的文章为自己学习其他书籍的时候的学习笔记，笔者认为有时候写下来远比看书走读代码来的搞笑的多。不足之处还希望可以多多指教
