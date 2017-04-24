@@ -41,8 +41,12 @@ enqueueInboundEventLocked（）函数将其放入到派发队列中
 
 2：派发线程的线程循环
 
-dispactcherOnce()------>dispatchOnceInnerLocked()----->dispatchMotionLocked()----->dispatchEventlocked（）
+dispactcherOnce()------>dispatchOnceInnerLocked()----->dispatchMotionLocked()----->
+
+dispatchEventlocked（）
+
 1.1 dispactcherOnce():
+
  1）通过dispatchOnceInnerLocked(&nextWakeupTime)进行事件的派发 其中nextWakeupTime为
 
 LONG_LONG_MIN将使派发线程立刻开始下次线程循环
